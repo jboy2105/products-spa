@@ -1,32 +1,34 @@
-# React + TypeScript + Vite
+# Evaluación Técnica FrontEnd
+# Gestión de Productos (SPA)
+# Por José Boy Castilla (s2785383)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web (Single Page Application) para la gestión CRUD de productos financieros (cuentas, créditos y tarjetas), construida con React, TypeScript y Vite.
 
-Currently, two official plugins are available:
+## Características
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Listado paginado** de productos (5 registros por página).
+- **Búsqueda con debounce** por nombre y filtros por **categoría** y **estado** (activo/inactivo).
+- **Ver detalle** de cada producto, incluyendo fechas de registro y última modificación.
+- **Crear y editar** productos mediante un modal con validaciones básicas.
+- **Eliminar** productos con diálogo de confirmación.
+- **Estados de carga, vacío y error** con reintentos automáticos.
+- **Mensajes de confirmación/error** tras cada acción.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React 18** + **TypeScript** + **Vite**
+- **TanStack Query (React Query)** para el manejo del estado del servidor y caché
+- **CSS Modules** para los estilos
+- **JSON Server** como API REST simulada
 
-## Expanding the Oxlint configuration
+## Requisitos previos
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- [Node.js](https://nodejs.org/) (v18 o superior)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## Cómo ejecutar el proyecto en local
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+1. **Clonar el repositorio e instalar dependencias:**
+   ```bash
+   git clone [https://github.com/tu-usuario/products-spa.git](https://github.com/tu-usuario/products-spa.git)
+   cd products-spa
+   npm install
